@@ -1,0 +1,156 @@
+/* Categories Grid - 3 cards in a single row, no wrapping */
+.em-document-categories-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-bottom: 32px;
+}
+
+/* Category Card */
+.em-document-category-card {
+  all: unset;
+  position: relative;
+  background: #FFFFFF;
+  border-radius: 16px;
+  padding: 24px;
+  min-height: 160px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1), 0 1px 2px rgba(0, 0, 0, 0.06);
+  transition: all 160ms ease-out;
+  overflow: hidden;
+  cursor: pointer;
+  text-align: left;
+}
+
+.em-document-category-card:hover {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1), 0 2px 4px rgba(0, 0, 0, 0.06);
+  transform: translateY(-2px);
+}
+
+.em-document-category-card:focus-visible {
+  outline: 2px solid #3B82F6;
+  outline-offset: 2px;
+}
+
+.em-document-category-card--active {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15), 0 2px 4px rgba(0, 0, 0, 0.1);
+  border: 1px solid #E5E7EB;
+}
+
+/* Badge (top right) */
+.em-document-category-badge {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 500;
+  z-index: 2;
+}
+
+.em-document-category-badge--green {
+  background: #D1FAE5;
+  color: #065F46;
+}
+
+.em-document-category-badge--blue {
+  background: #DBEAFE;
+  color: #1E40AF;
+}
+
+.em-document-category-badge--orange {
+  background: #FED7AA;
+  color: #92400E;
+}
+
+/* Icon */
+.em-document-category-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+  flex-shrink: 0;
+}
+
+.em-document-category-icon--green {
+  background: #ECFDF5;
+  color: #10B981;
+}
+
+.em-document-category-icon--blue {
+  background: #EFF6FF;
+  color: #2563EB;
+}
+
+.em-document-category-icon--orange {
+  background: #FFF7ED;
+  color: #F59E0B;
+}
+
+/* Content */
+.em-document-category-content {
+  flex: 1;
+}
+
+.em-document-category-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #111827;
+  margin: 0 0 8px 0;
+  line-height: 1.3;
+}
+
+.em-document-category-description {
+  font-size: 14px;
+  color: #6B7280;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Background decorative shape */
+.em-document-category-bg-shape {
+  position: absolute;
+  bottom: -20px;
+  right: -20px;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  opacity: 0.3;
+  z-index: 0;
+}
+
+.em-document-category-bg-shape--green {
+  background: radial-gradient(circle, #D1FAE5 0%, transparent 70%);
+}
+
+.em-document-category-bg-shape--blue {
+  background: radial-gradient(circle, #DBEAFE 0%, transparent 70%);
+}
+
+.em-document-category-bg-shape--orange {
+  background: radial-gradient(circle, #FED7AA 0%, transparent 70%);
+}
+
+/* Dark mode */
+.em-app--dark .em-document-category-card {
+  background: #1F2937;
+  border-color: #374151;
+}
+
+.em-app--dark .em-document-category-card--active {
+  border-color: #4B5563;
+}
+
+.em-app--dark .em-document-category-title {
+  color: #F9FAFB;
+}
+
+.em-app--dark .em-document-category-description {
+  color: #9CA3AF;
+}
+

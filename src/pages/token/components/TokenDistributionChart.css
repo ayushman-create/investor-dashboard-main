@@ -1,0 +1,113 @@
+/* ================= CARD ================= */
+
+.td-card {
+  width: 100%;
+  min-width: 0;
+  border-radius: 28px;
+  padding: 28px;
+  background: #ffffff;
+}
+
+
+/* ================= HEADER ================= */
+
+.td-title {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 600;
+  color: #000000;
+}
+
+.td-subtitle {
+  margin-top: 4px;
+  font-size: 15px;
+  color: #9ca3af;
+}
+
+/* ================= CHART ================= */
+.td-chart {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.td-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  max-width: 280px;
+  margin: 0 auto;
+}
+
+
+/* ================= DONUT ================= */
+
+.td-donut {
+  display: block;
+}
+
+/* Thin white rings */
+.td-donut-border {
+  fill: none;
+  stroke: rgba(255, 255, 255, 0.3);
+  stroke-width: 1.5;
+}
+
+/* Segments */
+.td-donut-segment {
+  fill: none;
+  stroke-width: 40;              /* MATCH sector allocation */
+  stroke-linecap: butt;          /* IMPORTANT */
+  cursor: pointer;
+  transform-origin: center;
+  transition: transform 0.2s ease, filter 0.25s ease, opacity 0.25s ease;
+}
+
+/* Hover */
+.td-donut-segment:hover {
+  transform: scale(1.02);
+  filter: brightness(1.1);
+  opacity: 1;
+}
+
+/* ================= CENTER ================= */
+
+.td-center-text {
+  font-size: 14px;
+  font-weight: 600;
+  fill: #6B7280;
+  text-anchor: middle;
+}
+
+.td-icon {
+  fill: none;
+  stroke: #6B7280;
+  stroke-width: 2.5;
+  stroke-linecap: round;
+}
+
+
+/* ================= LEGEND ================= */
+
+.td-legend {
+  display: flex;
+  justify-content: center;
+  gap: 28px;
+  margin-top: 12px;
+}
+
+.td-legend-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 16px;
+  color: #9ca3af;
+  cursor: pointer;
+}
+
+.td-dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+}

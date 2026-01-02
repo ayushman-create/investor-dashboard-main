@@ -1,0 +1,157 @@
+/* Stats Cards Grid - 4 cards in a single row, no wrapping */
+.em-document-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+/* Individual Stat Card */
+.em-document-stat-card {
+  position: relative;
+  background: #FFFFFF;
+  border-radius: 16px;
+  padding: 24px;
+  min-height: 140px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1), 0 1px 2px rgba(0, 0, 0, 0.06);
+  transition: all 160ms ease-out;
+  overflow: hidden;
+  cursor: default;
+}
+
+.em-document-stat-card:hover {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1), 0 2px 4px rgba(0, 0, 0, 0.06);
+  transform: translateY(-2px);
+}
+
+/* Badge (top right) */
+.em-document-stat-badge {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 500;
+  z-index: 2;
+}
+
+.em-document-stat-badge--blue {
+  background: #DBEAFE;
+  color: #1E40AF;
+}
+
+.em-document-stat-badge--green {
+  background: #D1FAE5;
+  color: #065F46;
+}
+
+.em-document-stat-badge--orange {
+  background: #FED7AA;
+  color: #92400E;
+}
+
+.em-document-stat-badge--purple {
+  background: #E9D5FF;
+  color: #6B21A8;
+}
+
+/* Icon */
+.em-document-stat-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+  flex-shrink: 0;
+}
+
+.em-document-stat-icon--blue {
+  background: #EFF6FF;
+  color: #2563EB;
+}
+
+.em-document-stat-icon--green {
+  background: #ECFDF5;
+  color: #10B981;
+}
+
+.em-document-stat-icon--orange {
+  background: #FFF7ED;
+  color: #F59E0B;
+}
+
+.em-document-stat-icon--purple {
+  background: #F5F3FF;
+  color: #8B5CF6;
+}
+
+/* Content */
+.em-document-stat-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.em-document-stat-label {
+  font-size: 14px;
+  color: #6B7280;
+  margin: 0 0 8px 0;
+  font-weight: 400;
+}
+
+.em-document-stat-value {
+  font-size: 32px;
+  font-weight: 600;
+  color: #111827;
+  line-height: 1.2;
+  margin: 0;
+  letter-spacing: -0.02em;
+}
+
+/* Background decorative shape */
+.em-document-stat-bg-shape {
+  position: absolute;
+  bottom: -20px;
+  right: -20px;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  opacity: 0.3;
+  z-index: 0;
+}
+
+.em-document-stat-bg-shape--blue {
+  background: radial-gradient(circle, #DBEAFE 0%, transparent 70%);
+}
+
+.em-document-stat-bg-shape--green {
+  background: radial-gradient(circle, #D1FAE5 0%, transparent 70%);
+}
+
+.em-document-stat-bg-shape--orange {
+  background: radial-gradient(circle, #FED7AA 0%, transparent 70%);
+}
+
+.em-document-stat-bg-shape--purple {
+  background: radial-gradient(circle, #E9D5FF 0%, transparent 70%);
+}
+
+/* Dark mode */
+.em-app--dark .em-document-stat-card {
+  background: #1F2937;
+}
+
+.em-app--dark .em-document-stat-value {
+  color: #F9FAFB;
+}
+
+.em-app--dark .em-document-stat-label {
+  color: #9CA3AF;
+}
+

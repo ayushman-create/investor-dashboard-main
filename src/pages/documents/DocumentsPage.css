@@ -1,0 +1,56 @@
+.em-documents-page {
+  min-height: 100vh;
+  background: #F9FAFB;
+  transition: margin-left 0.28s ease;
+}
+
+.em-documents-page-content {
+  padding: 40px;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+/* Dark mode */
+.em-app--dark .em-documents-page {
+  background: #000000;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1200px) {
+  .em-document-stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .em-document-categories-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .em-documents-page-content {
+    padding: 24px;
+  }
+  
+  .em-document-stats-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .em-document-categories-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .em-documents-header {
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .em-documents-header-actions {
+    margin-left: 0;
+    width: 100%;
+  }
+  
+  .em-documents-btn {
+    flex: 1;
+  }
+}
+

@@ -1,0 +1,696 @@
+/* ===============================
+   PORTFOLIO PAGE
+================================ */
+.portfolio-content {
+  padding: 24px 32px;
+  max-width: 100%;
+}
+
+/* ===============================
+   PORTFOLIO HEADER
+================================ */
+.portfolio-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 32px;
+}
+
+.portfolio-header-left {
+  flex: 1;
+}
+
+.portfolio-title {
+  font-size: 28px;
+  font-weight: 600;
+  color: #111827;
+  margin: 0 0 8px 0;
+  letter-spacing: -0.02em;
+}
+
+.portfolio-subtitle {
+  font-size: 14px;
+  color: #6B7280;
+  margin: 0;
+}
+
+.portfolio-header-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.export-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  border: none;
+  font-family: inherit;
+}
+
+.export-csv {
+  background: #ffffff;
+  color: #374151;
+  border: 1px solid #D1D5DB;
+}
+
+.export-csv:hover {
+  background: #F9FAFB;
+  border-color: #9CA3AF;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.export-csv:active {
+  transform: translateY(0);
+}
+
+.export-pdf {
+  background: #111827;
+  color: #ffffff;
+}
+
+.export-pdf:hover {
+  background: #1F2937;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.export-pdf:active {
+  transform: translateY(0);
+}
+
+/* ===============================
+   METRIC CARDS
+================================ */
+.portfolio-metrics {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 32px;
+}
+
+.metric-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 24px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  cursor: default;
+}
+
+.metric-card::before {
+  content: '';
+  position: absolute;
+  bottom: -40px;
+  right: -40px;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  opacity: 0.1;
+  transition: all 0.3s ease;
+}
+
+.metric-blue::before {
+  background: #3B82F6;
+}
+
+.metric-green::before {
+  background: #16A34A;
+}
+
+.metric-purple::before {
+  background: #7F22FE;
+}
+
+.metric-orange::before {
+  background: #F59E0B;
+}
+
+.metric-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+  transition: transform 0.3s ease;
+}
+
+.metric-card:hover .metric-icon {
+  transform: scale(1.1) rotate(5deg);
+}
+
+.metric-icon.blue {
+  background: #3B82F6;
+}
+
+.metric-icon.green {
+  background: #16A34A;
+}
+
+.metric-icon.purple {
+  background: #7F22FE;
+}
+
+.metric-icon.orange {
+  background: #F59E0B;
+}
+
+.metric-content {
+  position: relative;
+  z-index: 1;
+}
+
+.metric-label {
+  font-size: 13px;
+  color: #6B7280;
+  margin: 0 0 8px 0;
+  font-weight: 400;
+}
+
+.metric-value {
+  font-size: 28px;
+  font-weight: 600;
+  color: #111827;
+  margin: 0;
+  letter-spacing: -0.02em;
+}
+
+.metric-badge {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  font-size: 11px;
+  font-weight: 500;
+  padding: 4px 10px;
+  border-radius: 999px;
+  z-index: 2;
+}
+
+.metric-badge.blue {
+  background: #DBEAFE;
+  color: #1E40AF;
+}
+
+.metric-badge.green {
+  background: #D1FAE5;
+  color: #065F46;
+}
+
+.metric-badge.purple {
+  background: #F3E8FF;
+  color: #6B21A8;
+}
+
+.metric-badge.orange {
+  background: #FEF3C7;
+  color: #92400E;
+}
+
+/* ===============================
+   INVESTMENTS SECTION
+================================ */
+.investments-section {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.investments-header {
+  margin-bottom: 20px;
+}
+
+.investments-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #111827;
+  margin: 0 0 4px 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.info-icon {
+  width: 20px;
+  height: 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #F3F4F6;
+  cursor: help;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+}
+
+.info-icon:hover {
+  background: #E5E7EB;
+  transform: scale(1.15) rotate(180deg);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.info-icon:active {
+  transform: scale(1.1) rotate(180deg);
+}
+
+.investments-subtitle {
+  font-size: 14px;
+  color: #6B7280;
+  margin: 0;
+}
+
+/* ===============================
+   FILTERS AND SEARCH
+================================ */
+.investments-filters {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 16px;
+  background: #ffffff;
+  border: 1px solid #D1D5DB;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: inherit;
+}
+
+.filter-btn:hover {
+  background: #F9FAFB;
+  border-color: #9CA3AF;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.filter-btn:active {
+  transform: translateY(0);
+}
+
+.filter-btn svg {
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.filter-btn:hover svg {
+  transform: translateY(2px) rotate(180deg);
+}
+
+.filter-btn:active svg {
+  transform: translateY(1px) rotate(180deg);
+}
+
+.investments-search {
+  flex: 1;
+  min-width: 200px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 16px;
+  background: #ffffff;
+  border: 1px solid #D1D5DB;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+}
+
+.investments-search:focus-within {
+  border-color: #3B82F6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.investments-search-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 10px 0;
+  font-size: 14px;
+  color: #111827;
+  background: transparent;
+  font-family: inherit;
+}
+
+.investments-search-input::placeholder {
+  color: #9CA3AF;
+}
+
+/* ===============================
+   INVESTMENTS TABLE
+================================ */
+.investments-table-container {
+  overflow-x: auto;
+  margin-bottom: 20px;
+}
+
+.investments-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.investments-table thead {
+  background: #F9FAFB;
+}
+
+.investments-table th {
+  padding: 12px 16px;
+  text-align: left;
+  font-size: 12px;
+  font-weight: 600;
+  color: #6B7280;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-bottom: 1px solid #E5E7EB;
+}
+
+.investments-table td {
+  padding: 16px;
+  border-bottom: 1px solid #F3F4F6;
+  font-size: 14px;
+  color: #111827;
+}
+
+.investment-row {
+  transition: all 0.2s ease;
+  cursor: default;
+}
+
+.investment-row:hover {
+  background: #F9FAFB;
+  transform: translateX(2px);
+}
+
+.investment-row:hover .investment-avatar {
+  transform: scale(1.1);
+  box-shadow: 0 4px 8px rgba(59, 130, 246, 0.3);
+}
+
+.investment-name {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.investment-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #3B82F6;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 16px;
+  flex-shrink: 0;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.roi-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.roi-badge.positive {
+  color: #16A34A;
+}
+
+.roi-badge.negative {
+  color: #EF4444;
+}
+
+.stage-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  background: #D1FAE5;
+  color: #065F46;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.investment-row:hover .stage-badge {
+  transform: scale(1.05);
+  box-shadow: 0 2px 4px rgba(5, 95, 70, 0.2);
+}
+
+.action-btn {
+  all: unset;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.action-btn:hover {
+  background: #F3F4F6;
+  transform: scale(1.1);
+}
+
+.action-btn:active {
+  transform: scale(0.95);
+}
+
+/* ===============================
+   PAGINATION
+================================ */
+.investments-pagination {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  padding-top: 16px;
+  border-top: 1px solid #E5E7EB;
+}
+
+.pagination-info {
+  font-size: 14px;
+  color: #6B7280;
+}
+
+.pagination-count {
+  display: inline-block;
+  padding: 2px 8px;
+  background: #F3F4F6;
+  border-radius: 4px;
+  font-weight: 500;
+  color: #111827;
+  margin: 0 4px;
+}
+
+.pagination-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.pagination-btn {
+  all: unset;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  color: #6B7280;
+}
+
+.pagination-btn:hover:not(:disabled) {
+  background: #F3F4F6;
+  color: #111827;
+}
+
+.pagination-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.pagination-page {
+  all: unset;
+  min-width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #6B7280;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  padding: 0 8px;
+}
+
+.pagination-page:hover {
+  background: #F3F4F6;
+  color: #111827;
+}
+
+.pagination-page.active {
+  background: #3B82F6;
+  color: #ffffff;
+  box-shadow: 0 2px 4px rgba(59, 130, 246, 0.3);
+  transform: scale(1.05);
+}
+
+.pagination-page:active {
+  transform: scale(0.95);
+}
+
+.pagination-ellipsis {
+  color: #9CA3AF;
+  padding: 0 4px;
+}
+
+/* ===============================
+   DISCLAIMER
+================================ */
+.investments-disclaimer {
+  text-align: center;
+  font-size: 12px;
+  color: #6B7280;
+  padding-top: 16px;
+  border-top: 1px solid #E5E7EB;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+@media (max-width: 1200px) {
+  .portfolio-metrics {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .portfolio-content {
+    padding: 16px;
+  }
+
+  .portfolio-header {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .portfolio-header-actions {
+    width: 100%;
+  }
+
+  .export-btn {
+    flex: 1;
+  }
+
+  .portfolio-metrics {
+    grid-template-columns: 1fr;
+  }
+
+  .investments-filters {
+    flex-direction: column;
+  }
+
+  .investments-search {
+    width: 100%;
+  }
+
+  .investments-table-container {
+    overflow-x: scroll;
+  }
+
+  .investments-pagination {
+    flex-direction: column;
+    gap: 16px;
+    align-items: flex-start;
+  }
+}
+
+/* ===============================
+   DARK MODE
+================================ */
+.em-app--dark .portfolio-title {
+  color: #F9FAFB;
+}
+
+.em-app--dark .portfolio-subtitle,
+.em-app--dark .investments-subtitle {
+  color: #9CA3AF;
+}
+
+.em-app--dark .metric-card,
+.em-app--dark .investments-section {
+  background: #1F2937;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.em-app--dark .metric-value {
+  color: #F9FAFB;
+}
+
+.em-app--dark .export-csv {
+  background: #374151;
+  color: #F9FAFB;
+  border-color: #4B5563;
+}
+
+.em-app--dark .export-pdf {
+  background: #111827;
+}
+
+.em-app--dark .investments-table thead {
+  background: #374151;
+}
+
+.em-app--dark .investments-table th {
+  color: #9CA3AF;
+  border-bottom-color: #4B5563;
+}
+
+.em-app--dark .investments-table td {
+  color: #F9FAFB;
+  border-bottom-color: #374151;
+}
+
+.em-app--dark .investment-row:hover {
+  background: #374151;
+}
+
+.em-app--dark .filter-btn,
+.em-app--dark .investments-search {
+  background: #374151;
+  border-color: #4B5563;
+  color: #F9FAFB;
+}
+
+.em-app--dark .investments-search-input {
+  color: #F9FAFB;
+}
+
+.em-app--dark .investments-search-input::placeholder {
+  color: #6B7280;
+}
+

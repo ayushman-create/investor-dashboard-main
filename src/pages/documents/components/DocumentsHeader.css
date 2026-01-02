@@ -1,0 +1,124 @@
+.em-documents-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 32px;
+  padding: 0;
+}
+
+.em-documents-header-left {
+  flex: 1;
+}
+
+.em-documents-title {
+  font-size: 32px;
+  font-weight: 600;
+  color: #111827;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  margin: 0 0 8px 0;
+}
+
+.em-app--dark .em-documents-title {
+  color: #F9FAFB;
+}
+
+.em-documents-subtitle {
+  font-size: 15px;
+  color: #6B7280;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.em-app--dark .em-documents-subtitle {
+  color: #9CA3AF;
+}
+
+.em-documents-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-left: 24px;
+}
+
+.em-documents-btn {
+  all: unset;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 160ms ease-out;
+  white-space: nowrap;
+}
+
+.em-documents-btn--outline {
+  background: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  color: #111827;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.em-documents-btn--outline:hover {
+  background: #F9FAFB;
+  border-color: #D1D5DB;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transform: translateY(-1px);
+}
+
+.em-documents-btn--outline:active {
+  transform: translateY(0);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.em-documents-btn--primary {
+  background: #111827;
+  color: #FFFFFF;
+  border: none;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.em-documents-btn--primary:hover {
+  background: #1F2937;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+  transform: translateY(-1px);
+}
+
+.em-documents-btn--primary:active {
+  transform: translateY(0);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.em-documents-btn:focus-visible {
+  outline: 2px solid #3B82F6;
+  outline-offset: 2px;
+}
+
+.em-documents-btn svg {
+  flex-shrink: 0;
+}
+
+/* Dark mode */
+.em-app--dark .em-documents-btn--outline {
+  background: #1F2937;
+  border-color: #374151;
+  color: #F9FAFB;
+}
+
+.em-app--dark .em-documents-btn--outline:hover {
+  background: #374151;
+}
+
+.em-app--dark .em-documents-btn--primary {
+  background: #FFFFFF;
+  color: #111827;
+}
+
+.em-app--dark .em-documents-btn--primary:hover {
+  background: #F3F4F6;
+}
+

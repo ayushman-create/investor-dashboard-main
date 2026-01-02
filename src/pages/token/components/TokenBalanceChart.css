@@ -1,0 +1,227 @@
+/* ================= ROOT ================= */
+.tbc-card {
+  width: 100%;
+  min-width: 0;
+  padding: 28px 28px 36px;
+  border-radius: 24px;
+  background: var(--tbc-bg);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.08);
+  position: relative;
+}
+
+
+/* ================= THEME ================= */
+:root {
+  --tbc-bg: #ffffff;
+  --tbc-text: #0f172a;
+  --tbc-muted: #6b7280;
+  --tbc-grid: rgba(15, 23, 42, 0.12);
+  --tbc-blue: #5b5ce6;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --tbc-bg: #000000;
+    --tbc-text: #ffffff;
+    --tbc-muted: #9ca3af;
+    --tbc-grid: rgba(255, 255, 255, 0.2);
+  }
+}
+
+/* ================= HEADER ================= */
+.tbc-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.tbc-title {
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--tbc-text);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Info icon */
+/* Info icon */
+.em-info-icon {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #9CA3AF;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer !important; /* 🔥 FORCE OVERRIDE */
+}
+
+
+.em-info-icon svg {
+  display: block;
+    cursor: inherit;
+  /* 👇 move SVG up & right */
+  transform: translate(-1px, 3px);
+}
+
+.em-info-icon:hover {
+  background: #6B7280;
+  transform: scale(1.1);
+}
+
+.em-info-icon:focus-visible {
+  outline: 2px solid #3B82F6;
+  outline-offset: 2px;
+}
+
+.em-info-icon svg {
+  width: 10px;
+  height: 10px;
+  color: #FFFFFF;
+}
+
+.tbc-subtitle {
+  margin-top: 6px;
+  font-size: 15px;
+  color: var(--tbc-muted);
+}
+
+.tbc-actions button {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+/* ================= SVG ================= */
+.tbc-svg {
+  overflow: visible;
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.tbc-grid {
+  stroke: var(--tbc-grid);
+  stroke-dasharray: 6 6;
+  stroke-width: 1;
+}
+
+.tbc-grid.is-active {
+  opacity: 0.9;
+}
+
+.tbc-y-label {
+  fill: var(--tbc-muted);
+  font-size: 13px;
+  text-anchor: end;
+}
+
+.tbc-x-axis {
+  stroke: var(--tbc-grid);
+  stroke-width: 1.2;
+}
+
+.tbc-x-label {
+  fill: var(--tbc-muted);
+  font-size: 14px;
+  text-anchor: middle;
+  cursor: pointer;
+  transition: fill 0.15s ease;
+  user-select: none;
+}
+
+.tbc-x-label:hover {
+  fill: var(--tbc-blue);
+}
+
+.tbc-line {
+  fill: none;
+  stroke: var(--tbc-blue);
+  stroke-width: 3;
+}
+
+.tbc-point {
+  fill: var(--tbc-blue);
+  cursor: pointer;
+}
+
+.tbc-point.is-active {
+  fill: white;
+  stroke: var(--tbc-blue);
+  stroke-width: 3;
+  filter: drop-shadow(0 2px 8px rgba(91, 92, 230, 0.3));
+}
+
+.tbc-point:not(.is-active) {
+  opacity: 0.6;
+  transition: opacity 0.15s ease;
+}
+
+.tbc-x-label.is-active {
+  fill: var(--tbc-blue);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* ================= MONTH PILL ================= */
+.tbc-month-pill {
+  fill: rgba(91, 92, 230, 0.12);
+  rx: 12;
+}
+
+.tbc-month-pill-text {
+  fill: var(--tbc-blue);
+  font-size: 14px;
+  font-weight: 600;
+  text-anchor: middle;
+  pointer-events: none;
+}
+
+
+/* ================= TOOLTIP ================= */
+.tbc-tooltip {
+  position: absolute;
+  background: white;
+  padding: 8px 12px;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15), 0 2px 4px rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  pointer-events: none;
+  z-index: 1000;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  white-space: nowrap;
+  min-height: 32px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+@media (prefers-color-scheme: dark) {
+  .tbc-tooltip {
+    background: #1a1a1a;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3), 0 2px 4px rgba(0, 0, 0, 0.2);
+  }
+}
+
+.tbc-tooltip-main {
+  font-size: 14px;
+  font-weight: 600;
+  color: #111827;
+}
+
+@media (prefers-color-scheme: dark) {
+  .tbc-tooltip-main {
+    color: #ffffff;
+  }
+}
+
+.tbc-tooltip-sub {
+  font-size: 13px;
+  color: var(--tbc-blue);
+  font-weight: 500;
+}
